@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>ResNetConnect</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="Scripts\Adapter.ps1" /><EmbeddedResource Include="Scripts\Recover.ps1" /></ItemGroup>
+</Project>

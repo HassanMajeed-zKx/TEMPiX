@@ -1,0 +1,517 @@
+{
+  "settings": {
+    "subnetMask": "255.255.254.0",
+    "ipRangeFirstHost": 100,
+    "ipRangeLastHost": 200,
+    "ipsToTryPerCandidate": 3,
+    "sessionHours": 6,
+    "gatewayTimeoutMs": 2000,
+    "dadWaitMs": 4000,
+    "dns": [
+      "8.8.8.8",
+      "1.1.1.1"
+    ],
+    "internetCheck": {
+      "httpsUrl": "https://www.youtube.com",
+      "httpTimeoutMs": 5000,
+      "pingTargets": [
+        "8.8.8.8",
+        "1.1.1.1"
+      ]
+    }
+  },
+  "hostels": [
+    {
+      "id": "1",
+      "name": "Hostel 1",
+      "candidates": [
+        {
+          "vlanId": 292,
+          "subnet": "10.1.192.0",
+          "gateway": "10.1.192.1"
+        },
+        {
+          "vlanId": 293,
+          "subnet": "10.1.193.0",
+          "gateway": "10.1.193.1"
+        },
+        {
+          "vlanId": 294,
+          "subnet": "10.1.194.0",
+          "gateway": "10.1.194.1"
+        },
+        {
+          "vlanId": 295,
+          "subnet": "10.1.195.0",
+          "gateway": "10.1.195.1"
+        },
+        {
+          "vlanId": 296,
+          "subnet": "10.1.196.0",
+          "gateway": "10.1.196.1"
+        },
+        {
+          "vlanId": 297,
+          "subnet": "10.1.197.0",
+          "gateway": "10.1.197.1"
+        },
+        {
+          "vlanId": 298,
+          "subnet": "10.1.198.0",
+          "gateway": "10.1.198.1"
+        },
+        {
+          "vlanId": 299,
+          "subnet": "10.1.199.0",
+          "gateway": "10.1.199.1"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Hostel 2",
+      "candidates": [
+        {
+          "vlanId": 300,
+          "subnet": "10.1.200.0",
+          "gateway": "10.1.200.1"
+        },
+        {
+          "vlanId": 301,
+          "subnet": "10.1.201.0",
+          "gateway": "10.1.201.1"
+        },
+        {
+          "vlanId": 302,
+          "subnet": "10.1.202.0",
+          "gateway": "10.1.202.1"
+        },
+        {
+          "vlanId": 303,
+          "subnet": "10.1.203.0",
+          "gateway": "10.1.203.1"
+        },
+        {
+          "vlanId": 304,
+          "subnet": "10.1.204.0",
+          "gateway": "10.1.204.1"
+        },
+        {
+          "vlanId": 305,
+          "subnet": "10.1.205.0",
+          "gateway": "10.1.205.1"
+        },
+        {
+          "vlanId": 306,
+          "subnet": "10.1.206.0",
+          "gateway": "10.1.206.1"
+        },
+        {
+          "vlanId": 307,
+          "subnet": "10.1.207.0",
+          "gateway": "10.1.207.1"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Hostel 3",
+      "candidates": [
+        {
+          "vlanId": 308,
+          "subnet": "10.1.208.0",
+          "gateway": "10.1.208.1"
+        },
+        {
+          "vlanId": 309,
+          "subnet": "10.1.209.0",
+          "gateway": "10.1.209.1"
+        },
+        {
+          "vlanId": 310,
+          "subnet": "10.1.210.0",
+          "gateway": "10.1.210.1"
+        },
+        {
+          "vlanId": 311,
+          "subnet": "10.1.211.0",
+          "gateway": "10.1.211.1"
+        },
+        {
+          "vlanId": 312,
+          "subnet": "10.1.212.0",
+          "gateway": "10.1.212.1"
+        },
+        {
+          "vlanId": 313,
+          "subnet": "10.1.213.0",
+          "gateway": "10.1.213.1"
+        },
+        {
+          "vlanId": 314,
+          "subnet": "10.1.214.0",
+          "gateway": "10.1.214.1"
+        },
+        {
+          "vlanId": 315,
+          "subnet": "10.1.215.0",
+          "gateway": "10.1.215.1"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Hostel 4",
+      "candidates": [
+        {
+          "vlanId": 316,
+          "subnet": "10.1.216.0",
+          "gateway": "10.1.216.1"
+        },
+        {
+          "vlanId": 317,
+          "subnet": "10.1.217.0",
+          "gateway": "10.1.217.1"
+        },
+        {
+          "vlanId": 318,
+          "subnet": "10.1.218.0",
+          "gateway": "10.1.218.1"
+        },
+        {
+          "vlanId": 319,
+          "subnet": "10.1.219.0",
+          "gateway": "10.1.219.1"
+        },
+        {
+          "vlanId": 320,
+          "subnet": "10.1.220.0",
+          "gateway": "10.1.220.1"
+        },
+        {
+          "vlanId": 321,
+          "subnet": "10.1.221.0",
+          "gateway": "10.1.221.1"
+        },
+        {
+          "vlanId": 322,
+          "subnet": "10.1.222.0",
+          "gateway": "10.1.222.1"
+        },
+        {
+          "vlanId": 323,
+          "subnet": "10.1.223.0",
+          "gateway": "10.1.223.1"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Hostel 5",
+      "candidates": [
+        {
+          "vlanId": 324,
+          "subnet": "10.1.224.0",
+          "gateway": "10.1.224.1"
+        },
+        {
+          "vlanId": 325,
+          "subnet": "10.1.225.0",
+          "gateway": "10.1.225.1"
+        },
+        {
+          "vlanId": 326,
+          "subnet": "10.1.226.0",
+          "gateway": "10.1.226.1"
+        },
+        {
+          "vlanId": 327,
+          "subnet": "10.1.227.0",
+          "gateway": "10.1.227.1"
+        },
+        {
+          "vlanId": 328,
+          "subnet": "10.1.228.0",
+          "gateway": "10.1.228.1"
+        },
+        {
+          "vlanId": 329,
+          "subnet": "10.1.229.0",
+          "gateway": "10.1.229.1"
+        },
+        {
+          "vlanId": 330,
+          "subnet": "10.1.230.0",
+          "gateway": "10.1.230.1"
+        },
+        {
+          "vlanId": 331,
+          "subnet": "10.1.231.0",
+          "gateway": "10.1.231.1"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Hostel 6",
+      "candidates": [
+        {
+          "vlanId": 332,
+          "subnet": "10.1.232.0",
+          "gateway": "10.1.232.1"
+        },
+        {
+          "vlanId": 333,
+          "subnet": "10.1.233.0",
+          "gateway": "10.1.233.1"
+        },
+        {
+          "vlanId": 334,
+          "subnet": "10.1.234.0",
+          "gateway": "10.1.234.1"
+        },
+        {
+          "vlanId": 335,
+          "subnet": "10.1.235.0",
+          "gateway": "10.1.235.1"
+        },
+        {
+          "vlanId": 336,
+          "subnet": "10.1.236.0",
+          "gateway": "10.1.236.1"
+        },
+        {
+          "vlanId": 337,
+          "subnet": "10.1.237.0",
+          "gateway": "10.1.237.1"
+        },
+        {
+          "vlanId": 338,
+          "subnet": "10.1.238.0",
+          "gateway": "10.1.238.1"
+        },
+        {
+          "vlanId": 339,
+          "subnet": "10.1.239.0",
+          "gateway": "10.1.239.1"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Hostel 7",
+      "candidates": [
+        {
+          "vlanId": 340,
+          "subnet": "10.1.240.0",
+          "gateway": "10.1.240.1"
+        },
+        {
+          "vlanId": 341,
+          "subnet": "10.1.241.0",
+          "gateway": "10.1.241.1"
+        },
+        {
+          "vlanId": 342,
+          "subnet": "10.1.242.0",
+          "gateway": "10.1.242.1"
+        },
+        {
+          "vlanId": 343,
+          "subnet": "10.1.243.0",
+          "gateway": "10.1.243.1"
+        },
+        {
+          "vlanId": 344,
+          "subnet": "10.1.244.0",
+          "gateway": "10.1.244.1"
+        },
+        {
+          "vlanId": 345,
+          "subnet": "10.1.245.0",
+          "gateway": "10.1.245.1"
+        },
+        {
+          "vlanId": 346,
+          "subnet": "10.1.246.0",
+          "gateway": "10.1.246.1"
+        },
+        {
+          "vlanId": 347,
+          "subnet": "10.1.247.0",
+          "gateway": "10.1.247.1"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Hostel 8",
+      "candidates": [
+        {
+          "vlanId": 264,
+          "subnet": "10.1.164.0",
+          "gateway": "10.1.164.1"
+        },
+        {
+          "vlanId": 265,
+          "subnet": "10.1.165.0",
+          "gateway": "10.1.165.1"
+        },
+        {
+          "vlanId": 266,
+          "subnet": "10.1.166.0",
+          "gateway": "10.1.166.1"
+        },
+        {
+          "vlanId": 267,
+          "subnet": "10.1.167.0",
+          "gateway": "10.1.167.1"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Hostel 9",
+      "candidates": [
+        {
+          "vlanId": 268,
+          "subnet": "10.1.168.0",
+          "gateway": "10.1.168.1"
+        },
+        {
+          "vlanId": 269,
+          "subnet": "10.1.169.0",
+          "gateway": "10.1.169.1"
+        },
+        {
+          "vlanId": 270,
+          "subnet": "10.1.170.0",
+          "gateway": "10.1.170.1"
+        },
+        {
+          "vlanId": 271,
+          "subnet": "10.1.171.0",
+          "gateway": "10.1.171.1"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Hostel 10",
+      "candidates": [
+        {
+          "vlanId": 272,
+          "subnet": "10.1.172.0",
+          "gateway": "10.1.172.1"
+        },
+        {
+          "vlanId": 273,
+          "subnet": "10.1.173.0",
+          "gateway": "10.1.173.1"
+        },
+        {
+          "vlanId": 274,
+          "subnet": "10.1.174.0",
+          "gateway": "10.1.174.1"
+        },
+        {
+          "vlanId": 275,
+          "subnet": "10.1.175.0",
+          "gateway": "10.1.175.1"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Hostel 11",
+      "candidates": [
+        {
+          "vlanId": 276,
+          "subnet": "10.1.176.0",
+          "gateway": "10.1.176.1"
+        },
+        {
+          "vlanId": 277,
+          "subnet": "10.1.177.0",
+          "gateway": "10.1.177.1"
+        },
+        {
+          "vlanId": 278,
+          "subnet": "10.1.178.0",
+          "gateway": "10.1.178.1"
+        },
+        {
+          "vlanId": 279,
+          "subnet": "10.1.179.0",
+          "gateway": "10.1.179.1"
+        },
+        {
+          "vlanId": 280,
+          "subnet": "10.1.180.0",
+          "gateway": "10.1.180.1"
+        },
+        {
+          "vlanId": 281,
+          "subnet": "10.1.181.0",
+          "gateway": "10.1.181.1"
+        },
+        {
+          "vlanId": 282,
+          "subnet": "10.1.182.0",
+          "gateway": "10.1.182.1"
+        },
+        {
+          "vlanId": 283,
+          "subnet": "10.1.183.0",
+          "gateway": "10.1.183.1"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Hostel 12",
+      "candidates": [
+        {
+          "vlanId": 284,
+          "subnet": "10.1.184.0",
+          "gateway": "10.1.184.1"
+        },
+        {
+          "vlanId": 285,
+          "subnet": "10.1.185.0",
+          "gateway": "10.1.185.1"
+        },
+        {
+          "vlanId": 286,
+          "subnet": "10.1.186.0",
+          "gateway": "10.1.186.1"
+        },
+        {
+          "vlanId": 287,
+          "subnet": "10.1.187.0",
+          "gateway": "10.1.187.1"
+        },
+        {
+          "vlanId": 288,
+          "subnet": "10.1.188.0",
+          "gateway": "10.1.188.1"
+        },
+        {
+          "vlanId": 289,
+          "subnet": "10.1.189.0",
+          "gateway": "10.1.189.1"
+        },
+        {
+          "vlanId": 290,
+          "subnet": "10.1.190.0",
+          "gateway": "10.1.190.1"
+        },
+        {
+          "vlanId": 291,
+          "subnet": "10.1.191.0",
+          "gateway": "10.1.191.1"
+        }
+      ]
+    }
+  ]
+}
