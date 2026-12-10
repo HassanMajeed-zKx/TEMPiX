@@ -1,133 +1,130 @@
-ResNet Connect — ARP-first connection and recovery update
+ResNet Connect 1.0.0 — compact Windows x64 release
 
-RUN AND UPDATE
-Use Exit in the older running app (X only hides it), then launch the updated
-ResNetConnect.exe. Windows requires administrator elevation at launch.
-Requires Windows 10/11 x64, .NET 10 Desktop Runtime x64, and the supplied
-original hostels.json alongside the EXE. The JSON has not been edited/copied.
-Published EXE measured 429,765 bytes; it is framework-dependent, not a
-runtime-inclusive standalone binary. Build with powershell -File .\build.ps1.
+RUN AND REQUIREMENTS
+Run TEMPiX.exe and accept Windows administrator elevation. Only this EXE
+is needed. The hostel configuration, scripts, icons, notices and application
+libraries are embedded. No external JSON, DLLs or EXE.config are required.
+Uses Windows' built-in .NET Framework 4.8/WPF: included with Windows 10 version
+1903 and later, and Windows 11. No separate .NET 10 Desktop Runtime installation
+or runtime download is needed. This is a single-file Windows application using
+the OS-provided Framework, rather than a bundled modern .NET runtime.
+Requires x64 Windows, built-in PowerShell/CIM/Task Scheduler and suitable Ethernet.
+Use a direct cable from the hostel outlet to the laptop. Accept the disclaimer.
 
-ARP-FIRST CONNECTION
-The selected physical Ethernet adapter is revalidated and snapshotted first.
-Native IP Helper ResolveIpNetEntry2 sends ARP via the chosen interface index
-and its current source address. A single bounded helper probes gateways in
-parallel (up to 16 workers), retaining early replies when other probes time
-out. No switch ports, VLAN tags, Wi-Fi or VPN configurations are changed.
-Windows' built-in API needs no Npcap installation or third-party packet driver.
+SIZE
+The old 61.6 MB build bundled .NET 10 and WPF runtime binaries. The compact build
+uses the Windows-provided runtime and embeds only its managed compatibility
+libraries. The project and build.ps1 both reject releases over 10,000,000 bytes.
+Build output prints the exact final size. All release aliases now produce the
+same compact EXE; no larger standalone release or runtime-dependent .NET 10
+edition is delivered by build.ps1.
 
-Responding candidates are tried first, preserving their JSON-relative order.
-For each candidate the engine checks likely conflicts, tries a configured
-.100-.200 address using that candidate's third octet, applies the fixed
-255.255.254.0 mask, its own gateway and configured DNS, checks Windows DAD and
-actual configuration, then verifies gateway/DNS/HTTPS connectivity. YouTube
-opens only after internet verification; ARP alone never proves internet access
-or the switch's VLAN number.
+CONNECTION AND RESTORATION
+The optimized ARP discovery, five-address conflict batch, revalidated cache,
+Windows duplicate-address detection, bound gateway/DNS/HTTPS verification and
+original sequential fallback are retained. Every original candidate, host range
+and subnet mask is preserved. Never configure multiple candidate IPs concurrently.
+After verification, the interactive Windows shell opens YouTube once in the
+user's default browser. If an unelevated shell is unavailable, the connection
+stays active and the app explains how to open the page. Offline static sessions
+are clearly labeled. Disconnect restores DHCP and automatic DNS on the selected
+Ethernet adapter. For a matching ResNet assignment, it checks IPv4 and DNS
+directly and runs the Windows reset commands without starting PowerShell.
+An interrupted or unfamiliar state is handled by the existing recovery check.
+Minimize hides to the tray without changing the session or six-hour timer.
+X, Alt+F4 and tray Exit cancel work, reset the adapter and terminate. A reset
+failure keeps the recovery record and offers retry. Verification checks automatic
+settings independently of lease acquisition or internet access.
+The startup disclaimer explains that a connection replaces custom IPv4 and DNS
+settings on the selected adapter. Previous custom settings must be reentered if
+needed. The connection does not require a reproducible route table, a working
+original gateway, or a successful ARP discovery response.
+Link or address loss triggers a guarded disconnect. Replugging enables a new
+connection. IPv4 or DNS settings detected as external changes are preserved.
 
-If prioritized attempts fail (or probing has no suitable source address,
-receives no replies, or is unavailable), the original algorithm runs over the
-full candidate list in original order. Candidates sharing a /23 remain
-independent. Three IP attempts remain available for address conflicts; an
-unresponsive gateway advances to the next candidate. The previous offline
-static-IP retention behavior remains in the fallback, clearly labeled as
-unverified internet. Reconnect cache does not replace JSON or skip candidates.
+DIAGNOSE
+RUN DIAGNOSTICS and REFRESH execute basic ipconfig, with no /all switch. Output
+retains formatting, scrolls, stays in memory and can be copied to the clipboard.
+Last refresh and errors remain visible. No settings are changed or reports saved.
+Developer connection timing summaries remain in memory in the diagnostic view.
 
-FAST DISCONNECT
-Restoration and its independent readback now share one Windows helper process,
-removing a second PowerShell startup. WMI method objects are reused within a
-transaction. DHCP mode restoration removes this interface's manual IPv4
-addresses and enables DHCP using Set-NetIPInterface; it does not explicitly
-wait for a DHCP lease or internet connectivity. Static restoration preserves
-original addresses, masks, gateway metrics and DNS. Neither path performs
-ARP, HTTPS, speed tests or a DAD sleep as a prerequisite for disconnect.
-Windows must still finish configuration writes and verification. An in-flight
-write is allowed to finish before rollback. Instantaneous disconnect is not
-guaranteed; real disconnect latency was not measured on an altered adapter.
+SPEED TEST
+Only download Mbps is measured or displayed. Three adaptive HTTPS GET samples to
+speed.cloudflare.com/__down use bounded payloads and timeouts. No upload test,
+latency probes or jitter calculation remain. Only complete verified payloads count
+as throughput: decimal megabits divided by completed request seconds, including
+request overhead. Failed/partial measurements remain clearly identified.
+The active/selected Ethernet source and interface are bound for DNS and HTTPS.
+When no ready Ethernet address exists, the UI labels the Windows default route.
+HTTPS certificate/hostname/chain validation is retained. The Framework transport
+uses bound sockets and SslStream, without a driver, browser test or new service.
+Cancel, Disconnect, expiry and Exit stop speed traffic without waiting for its task.
+This is an independent client; no Cloudflare endorsement or affiliation is claimed.
 
-CRASH RECOVERY
-Before the first network write, the elevated application:
-- Creates administrator/SYSTEM-owned internal storage under
-  %ProgramData%\ResNetConnect\Recovery with protected ACLs.
-- Installs/verifies the ResNetConnectRecovery SYSTEM task, triggered at startup
-  and every minute, with retries and no dependency on the user's login.
-- Stores and flushes original settings plus intended trial values before each
-  write; atomic replacement uses write-through. No session history is kept.
-- Starts an independent PowerShell watchdog and waits for its READY handshake.
-If any protection step fails, the static-IP write is blocked.
+PRIVACY AND RECOVERY
+Diagnostics and speed results remain in memory. No reports, history or copied
+output are written to Desktop, Downloads or Documents. Last-success hints,
+pending recovery records and the recovery helper use the protected directory
+PROGRAMDATA\ResNetConnect\Recovery with administrator/SYSTEM permissions.
+An existing LOCALAPPDATA\ResNetConnect hint can be read on upgrade. New hints
+are written to protected storage to keep elevated file writes out of paths
+that standard users can redirect. Candidate data and ARP are always revalidated.
+Installing/replacing ResNetConnectRecovery's SYSTEM task requires explicit setup
+approval; existing approved tasks are verified. After an app crash the
+independent watchdog resets the adapter. After a Windows crash the recovery
+task can run once Windows starts. Recovery retries temporary Windows failures
+and keeps the pending record until it verifies automatic IPv4 and DNS.
+An older pending record can be retired after automatic settings are verified.
+If the older adapter still has manual settings, the app asks before resetting
+it. Declining keeps the record and leaves the adapter alone. No service/driver is added.
+OS crashes/power loss prevent code running until Windows restarts. Physical reboot
+and power-loss recovery have not been tested. No unconditional crash guarantee
+can be made. Third parties process ordinary network request metadata.
 
-The watchdog monitors PID AND process start time, so PID reuse cannot keep a
-lost session alive. After the owning process exits or crashes, recovery reads
-the actual adapter state and restores only configurations attributable to the
-recorded session (including partial writes). External unrelated changes are
-not blindly overwritten. Failed recovery keeps the original snapshot for a
-later retry/manual restoration. Success requires independent readback before
-the pending snapshot is deleted. A new application launch handles pending
-recovery before allowing any connection testing.
+BUILD
+Install .NET 10 SDK x64 on the development machine, then run:
+  powershell -File .\build.ps1
+This restores the official Framework reference assemblies and managed compatibility
+packages from NuGet. End users do not need the SDK. Produces TEMPiX.exe with
+identical artifacts\standalone and artifacts\small copies for old path compatibility.
+Legacy -Release Standalone/Both/Small arguments are accepted; all build one format.
+Only a verified under-limit administrator EXE is copied into the final locations.
+The source hostels.json remains the sole configuration source; rebuilding embeds it.
 
-ProgramData is used instead of user-writable LocalAppData because SYSTEM must
-not execute privileged recovery code from a user-writable folder. Recovery
-uses Windows' own powershell.exe and protected generated script, rather than
-running a copied application EXE as SYSTEM. Script/journal owners and ACLs
-exclude standard-user writes. Execution-policy settings are not changed.
-The SYSTEM task is restricted to SYSTEM and Administrators. It remains
-installed for recovery; with no pending snapshot it exits without changes.
+VERIFICATION
+Run powershell -File .\verify.ps1 from the source folder for the regression
+suite. Add -LiveReadOnly to compare native and CIM discovery, run selected-Ethernet
+ARP and HTTPS checks, measure Cloudflare download, and verify the desktop shell.
+The script builds an isolated development EXE with an asInvoker manifest and
+uses simulated adapter writes. Ship the EXE from build.ps1 instead.
 
-"App not open" means the owning process has ended. An app minimized to the
-tray is still running and intentionally retains its session. Normal Exit,
-Disconnect and expiry share the existing serialized restoration mechanism.
-An unsafe Exit retains the recovery journal and warns that recovery may fail.
+Developer modes (built by verify.ps1 with VerificationBuild=true):
+--verify, --verify-engine, --verify-optimization,
+--verify-restoration, --verify-recovery, --verify-lifecycle, --verify-close-processes,
+--verify-speed, --verify-https, --verify-release. Normal release execution requests
+administrator elevation. For non-elevated development checks, build with an explicit
+asInvoker test manifest into an internal test directory; never distribute that build.
+--verify-speed-live and --verify-https-live send real interface-bound traffic without
+adapter writes. --verify-adapter-readonly and --verify-gateways inspect/probe only.
+Scripts\VerifyAdapterScript.ps1 tests actual script functions with mocked boundaries.
+--verify-published <EXE> runs the release's embedded --verify-release checks and
+returns their exit code. --benchmark-live and --benchmark-restoration modify the adapter and require
+network-owner authorization. No real adapter writes were performed for this update.
+Simulated adapter tests do not establish real university connection/restoration speed.
 
-IMPORTANT GUARANTEE LIMIT
-No software can execute restoration while Windows is crashed or the device is
-powered off. Persistent static settings may exist until Windows starts and
-recovery can run. Recovery depends on functioning Windows services/drivers,
-storage, Task Scheduler and the adapter being present. If recovery cannot be
-verified, the snapshot is retained and new connection writes are blocked.
-This is best-effort crash/reboot recovery, NOT an unconditional guarantee that
-static settings can never remain after a crash. A real power-loss/boot test
-and real adapter restoration after a crash have not been performed here.
+LIMITATIONS
+Draft Terms require Pakistani legal review; owner, university and support details
+remain unfilled. No university endorsement is represented. Compatibility with every
+Windows/device combination, a pristine Windows VM and physical crash/reboot recovery
+has not been tested. Build-size enforcement uses the stricter decimal 10 MB limit.
+Windows' installed Framework is an OS prerequisite, not an embedded runtime.
+See AUDIT.md for findings, benchmark methodology and the remaining hardware tests.
+See AUTOMATIC-RESET.md for the current adapter and recovery behavior. The earlier
+GATEWAY-FIX.md describes the superseded static restoration approach.
 
-VERIFICATION ACTUALLY PERFORMED
-- Release build: zero warnings/errors.
-- Real selected-interface ARP: eight configured candidate gateways probed,
-  one reply including the current gateway, about 2.4-2.5 seconds. Fresh
-  before/after Windows reads confirmed no IPv4/DNS changes. No switch VLAN
-  was identified by this test.
-- Engine simulations: ARP prioritization, failed-priority original-order
-  fallback, offline fallback, browser gating, conflicts, cancellation,
-  partial-write rollback, DHCP/static restoration, expiry and verification
-  failures. Existing diagnostics/tray/single-instance regressions passed.
-- Recovery persistence and policy tests passed, including partial settings,
-  unrelated external edits, failed verification, retry and PID reuse.
-- The actual recovery/watchdog script ran with simulated adapter operations.
-  Killing a real synthetic owner process caused simulated restoration in
-  about 0.2 seconds. This is NOT a real adapter-restoration speed measurement.
-- The actual startup script restored simulated DHCP/static states and retained
-  its snapshot after failure. No Windows reboot/power loss was performed.
-- Mocked Windows script tests passed for combined restore/readback, DHCP mode
-  restoration, exact static restoration and rejection of mismatched readback.
-- Privileged storage/SYSTEM-task installation was NOT exercised in this
-  non-administrator verification session. --verify-protection reported NOT RUN
-  rather than claiming success. First real connection verifies installation
-  and watchdog readiness before any adapter write.
+References
+Windows Framework inclusion: https://learn.microsoft.com/dotnet/framework/install/on-windows-and-server
+Cloudflare endpoint reference: https://github.com/cloudflare/speedtest
 
-DEVELOPER CHECKS (pass/fail output only; no diagnostic contents saved)
-Run from this project folder:
-  ResNetConnect.exe --verify-engine
-  ResNetConnect.exe --verify-lifecycle
-  ResNetConnect.exe --verify-recovery
-  ResNetConnect.exe --verify-gateways
-  ResNetConnect.exe --verify-adapter-readonly
-  ResNetConnect.exe --verify
-  powershell -File .\Scripts\VerifyAdapterScript.ps1
-With administrator elevation, --verify-protection installs/checks protected
-storage, the real SYSTEM task and watchdog, reads configuration before/after,
-then disarms the test snapshot. It never applies an IP, but the recovery task
-remains installed. The other verification modes use simulated writes or
-read-only Windows operations. They do not prove a real crash/boot restoration.
-
-No reports, logs, diagnostic files, configuration copies or browsing history
-are written in normal operation. Only the protected pending recovery record
-exists while restoration is outstanding. SPEED TEST remains a later step.
-Original hostels.json SHA256:
+Original supplied hostels.json SHA256:
 34503E65FAA04DEDC39AD9917445E13C103DF9424314ED0F982FA3FB971E2690
