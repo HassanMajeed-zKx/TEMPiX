@@ -1,0 +1,147 @@
+NETRONiX TEMPiX — TERMS OF SERVICE AND END-USER SOFTWARE AGREEMENT Version 1.0 | Release draft
+
+IMPORTANT NOTICE: READ THIS AGREEMENT IN FULL. BY AFFIRMATIVELY USING THE SOFTWARE, YOU ACKNOWLEDGE THAT IT MODIFIES WINDOWS NETWORK SETTINGS AND THAT YOUR USE IS VOLUNTARY AND AT YOUR OWN RISK. THE SOFTWARE IS PROVIDED AS IS AND AS AVAILABLE. THE LIMITATIONS AND EXCLUSIONS BELOW APPLY TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+1.  PARTIES AND DEFINITIONS
+
+This agreement governs your use of TEMPiX (the Software), distributed on behalf of NETRONiX, a GIKI society. “You” and “User” mean the individual accepting this agreement or operating the Software. “Released Parties” means NETRONiX, its members, representatives, administrators, volunteers, contributors, developers, maintainers and the creator of the Software (R33), to the extent each is entitled to the protections of this agreement. References to NETRONiX do not imply that the society is a separately incorporated legal entity. References to Windows, Microsoft, YouTube, Google or Cloudflare identify third-party products or services and do not imply sponsorship or endorsement.
+
+2.  ACCEPTANCE AND VOLUNTARY USE
+
+Use of the Software is entirely optional. You may decline these terms and close the Software without initiating a connection. By selecting Connect and proceeding, you acknowledge that you have read and understood the agreement, including the technical limitations and network configuration changes described below. You must not use the Software if you disagree with any applicable term.  Where applicable law requires parental or guardian consent, you must obtain it before use. Nothing in this agreement substitutes for permissions required by the university or the device owner.
+
+3.  PURPOSE AND SCOPE
+
+TEMPiX is a temporary connectivity utility intended for authorized users of the university hostel Ethernet network. It attempts to establish connectivity by applying a suitable static IPv4 configuration when ordinary automatic address assignment is incorrect or unavailable, including situations involving rogue DHCP servers. It does not remove rogue DHCP servers, repair the campus network, change switch-port VLAN membership, repair hardware or drivers, or guarantee internet access. It is not a VPN, firewall, antivirus product, network repair service or substitute for university IT support. You must not use it on networks for which it was not intended or where you lack authorization.
+
+4.  LIMITED PERMISSION TO USE
+
+Subject to these terms and applicable campus policies, you may use the Software for its intended connectivity purpose. No ownership of the Software or its branding is transferred to you. You must not misrepresent modified versions as official NETRONiX releases, distribute malicious modifications, use the Software to interfere with other users, or circumvent applicable network access restrictions. Nothing in this section limits rights that cannot lawfully be restricted or rights granted under applicable third-party software licences.
+
+5.  DEVICE OWNERSHIP AND ADMINISTRATIVE PERMISSION
+
+You are responsible for ensuring that you own the device or have the owner’s permission to modify its network settings. The Software may require Windows administrator privileges to perform its intended operations. By granting those privileges and initiating a connection, you authorize the network configuration changes described in this agreement. You must not use the Software on managed, employer-owned, shared or restricted devices without the relevant administrator’s approval. You are responsible for understanding any organizational policies that apply to your device.
+
+6.  DIRECT ETHERNET REQUIREMENT
+
+The Ethernet cable from the hostel network must be connected directly to your computer. Do not use the Software through a personal router, wireless router, extender or other intermediary networking device. Do not assume that a successful connection through an unsupported arrangement establishes compatibility. Select the correct hostel and, where requested, the correct physical Ethernet adapter. Incorrect selection or an unsupported topology may cause failed connections, address conflicts or interruptions.
+
+7.  USER RESPONSIBILITY AND ASSUMPTION OF RISK
+
+To the maximum extent permitted by law, you assume responsibility for your decision to install, launch, authorize and use the Software and for risks associated with your device and its configuration. You are responsible for maintaining backups, recording important manual network settings, obtaining appropriate permissions, keeping Windows and drivers in a suitable condition, and deciding whether temporary interruption of connectivity is acceptable. You acknowledge that the Released Parties cannot inspect or control every user’s hardware, operating system, driver version, security software, network environment or existing configuration.
+
+You are recommended to not use the Software during examinations, critical downloads, remote work, important communications or other activities where a temporary network interruption could cause material harm. Do not rely on it for emergency communications or safety-critical systems.
+
+8.  AUTHORIZATION TO REPLACE NETWORK SETTINGS
+
+When you initiate a connection, you authorize the Software to replace the selected Ethernet adapter’s IPv4 address, subnet mask, default gateway and DNS configuration as necessary for its intended operation. Existing static settings may be overwritten. Under the intended DHCP-reset behaviour, disconnection returns the affected adapter to automatic IPv4 and DNS assignment rather than recreating a previously configured static address, gateway or DNS server. If you intentionally maintain static settings, record them before proceeding and decline use if you require their exact preservation. A return to automatic assignment is not a guarantee that the original internet connection or a particular DHCP lease will be recovered.
+
+9.  NETWORK AND SYSTEM RISKS
+
+Network configuration changes may temporarily or persistently interrupt connectivity. Potential causes include incompatible or defective drivers, Windows updates, damaged cables, hardware faults, third-party security products, VPN software, managed-device policies, unavailable gateways, duplicate addresses, stale routing information, DHCP failures, DNS failures, power loss and unexpected process termination. Interactions between these conditions and the Software may produce outcomes that were not encountered during testing. The Software is not intended to modify device drivers or repair Windows. Nevertheless, no representation is made that all interactions with drivers or Windows components will be free of adverse effects.
+
+10. DISCLAIMER OF WARRANTIES
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED “AS IS,” “AS AVAILABLE” AND WITH ALL FAULTS, WITHOUT EXPRESS, IMPLIED OR STATUTORY WARRANTIES, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, COMPATIBILITY, AVAILABILITY, SECURITY OR UNINTERRUPTED OPERATION. THE RELEASED PARTIES DO NOT WARRANT THAT THE SOFTWARE WILL CONNECT SUCCESSFULLY, THAT IT WILL BE ERROR-FREE, THAT EVERY DEFECT WILL BE CORRECTED, OR THAT NETWORK SETTINGS WILL ALWAYS BE RESTORED AUTOMATICALLY. TESTING, DOCUMENTATION AND SUPPORT DO NOT CREATE A GUARANTEE OF PERFORMANCE.
+
+11. LIMITATION AND EXCLUSION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE RELEASED PARTIES SHALL NOT BE LIABLE FOR LOSS, DAMAGE, COST, EXPENSE OR CLAIM ARISING OUT OF OR RELATING TO THE DOWNLOAD, INSTALLATION, AUTHORIZATION, USE, MISUSE, INABILITY TO USE OR REMOVAL OF THE SOFTWARE, WHETHER ASSERTED IN CONTRACT, TORT (INCLUDING NEGLIGENCE WHERE LAWFULLY EXCLUDABLE), STATUTE OR OTHERWISE.
+
+This exclusion is intended to encompass, where legally permissible, direct, indirect, incidental, special, consequential and exemplary damages; loss of connectivity, data, productivity, academic opportunities, income or business; interruption of services; costs of technical assistance, driver repair, operating-system repair or reinstallation; network reconfiguration; hardware or software incompatibility; and claims arising from third-party networks, services or actions. It applies even where a Released Party has been advised of the possibility of such loss.
+
+Where a complete exclusion is not enforceable but a monetary limitation is permitted, the aggregate liability of the Released Parties for claims arising from the Software shall be limited to the amount you actually paid to NETRONiX for the Software, which is and always will be ZERO (its free and always will be), subject to any mandatory minimum remedy required by law. Nothing in this agreement excludes liability for fraud, wilful misconduct or any other liability that applicable law prohibits excluding or limiting. Mandatory statutory and consumer rights remain unaffected.
+
+12. RELEASE AND INDEMNIFICATION
+
+To the extent lawful, you agree not to hold the Released Parties responsible for losses for which liability is validly excluded under this agreement. To the extent permitted by law, you agree to indemnify the Released Parties against reasonable third-party claims, losses and expenses arising from your unauthorized use, deliberate misuse, violation of network policies or material breach of these terms. This provision does not require you to indemnify a Released Party for its own conduct to the extent such indemnification is prohibited by law. Any release or indemnity is subject to the mandatory protections of applicable law.
+
+13. THIRD-PARTY NETWORKS AND SERVICES
+
+The campus network, Windows, device drivers, DNS resolvers, browsers and internet services are operated or supplied by parties outside NETRONiX’s control. Their availability and behaviour are not guaranteed by NETRONiX. Following a successful connection, the Software is intended to open https://www.netronixgiiki.com in your default browser. This may initiate ordinary browser requests and related browser activity. If a speed-test feature is included, it may exchange measurement traffic with Cloudflare or another identified measurement provider. Such traffic consumes bandwidth and may expose ordinary connection metadata, including your public IP address, to the provider. Third-party terms and privacy policies apply to those services. A failed browser launch or speed test does not necessarily indicate that the Ethernet configuration is incorrect.
+
+14. PRIVACY AND LOCAL DATA
+
+The intended design does not include advertising, telemetry or collection of personal browsing history. Necessary application data, such as a previously successful configuration, adapter identifiers, preferences or recovery records, may be retained locally in an application-specific directory such as %LOCALAPPDATA%\TEMPiX. These records may contain network configuration information. Diagnostic output may contain IP addresses, hardware addresses and other device information; review it before sharing it. The Software is not intended to create reports or configuration files in ordinary user-facing folders such as Desktop, Downloads or Documents. Windows, the browser and third-party services may independently retain their own records. No guarantee is made regarding third-party data handling.
+
+15. SUPPORT, UPDATES AND AVAILABILITY
+
+NETRONiX may provide assistance or updates at its discretion, but undertakes no continuing obligation to maintain compatibility, provide support, resolve defects or ensure availability. Hostel configurations and campus policies may change. An older release may cease to function correctly. Obtain the Software from a trusted NETRONiX distribution channel and do not rely on unofficial copies. Contact the relevant university IT or network administration for persistent connectivity issues. Support communications do not amend this agreement unless expressly agreed by an authorized party.
+
+16. ACCEPTABLE USE AND CAMPUS POLICY
+
+You must comply with applicable law and university network policies. Do not use the Software to impersonate another device, deliberately occupy another user’s address, disrupt network services, evade access controls or obtain unauthorized access, Its not really possible but don't try! If you observe an address conflict or network disruption, disconnect and report the issue. Permission to use the Software does not grant permission to use any particular IP address outside the authorized configuration range or to modify campus infrastructure.
+
+17. SUSPENSION, TERMINATION AND CHANGES
+
+You may stop using the Software at any time. Disconnect or close it normally before removing it. NETRONiX may discontinue distribution or support, or restrict future access where appropriate. Updated terms may accompany future releases; material changes should be presented for acceptance before continued use of the updated release. Provisions concerning liability, warranties, indemnification and disputes survive termination to the extent applicable. Uninstalling or deleting the executable does not itself guarantee that Windows network settings have been reset.
+
+18. GOVERNING LAW AND DISPUTES
+
+This agreement is intended to be governed by the applicable laws of Pakistan, subject to mandatory rules that provide otherwise. Disputes should first be raised through an appropriate NETRONiX or university support channel where practicable. Any unresolved dispute may be brought before a court of competent jurisdiction in accordance with applicable law. Nothing in this agreement prevents a user from exercising a mandatory legal remedy or contacting a competent authority.
+
+19. SEVERABILITY AND ENTIRE AGREEMENT
+
+If a provision is found invalid or unenforceable, it shall apply only to the extent legally permissible, and the remaining provisions shall continue in effect where lawful. A failure to enforce a provision does not constitute a waiver of future enforcement. This agreement describes the terms applicable to use of the Software and does not override mandatory law, applicable university policies or separately applicable third-party licences.
+
+20. TECHNICAL OPERATION — STEP-BY-STEP DESCRIPTION
+
+The following describes the intended engineering design and normal operating sequence of TEMPiX. It is a technical explanation, not a warranty that every safeguard will operate in every environment or that every described implementation has been independently verified.
+
+Step 1 — Startup and consent. The Software presents a direct-Ethernet warning and requires acknowledgement before normal use. Administrator permissions are requested or required for configuration changes.
+
+Step 2 — Adapter identification. The Software is designed to identify the physical Ethernet adapter and avoid modifying Wi-Fi, VPN, virtual and unrelated adapters. Where multiple eligible adapters are present, selection should be resolved before modification.
+
+Step 3 — Hostel configuration. The selected hostel determines the candidate VLAN-associated subnet entries and gateways from the supplied configuration. The subnet mask is fixed at 255.255.254.0 (/23). Candidate IP addresses are restricted to the configured host range, ordinarily .100 through .200. The configured DNS servers are used. The Software does not change the switch port’s VLAN or configure VLAN tagging.
+
+Step 4 — Candidate discovery. The optimized design uses previously successful configuration information, where available, and ARP-based gateway discovery to prioritize likely candidates. Candidate gateways are treated separately even when their calculated /23 networks overlap. A gateway response is evidence of reachability, not conclusive proof of VLAN identity. If discovery is unsuccessful, the design provides a bounded candidate-testing fallback.
+
+Step 5 — Address selection. The Software is designed to select candidate addresses within the permitted range and check for likely conflicts before use. Parallel ARP probes may reduce unnecessary configuration changes. A silent address is not proof that it is unused; sleeping devices, concurrent users and network filtering can conceal conflicts. Windows duplicate-address detection is intended to remain enabled.
+
+Step 6 — Configuration application. The Software applies the selected static IPv4 address, fixed subnet mask, candidate gateway and configured DNS servers to the selected adapter using supported Windows configuration mechanisms. Existing incorrect static or DHCP-derived settings may be replaced. The intended design avoids unnecessary adapter restarts and changes to unrelated interfaces.
+
+Step 7 — Validation. The Software is designed to check Windows address readiness and connectivity through the selected Ethernet interface before reporting success. Failed candidates may be replaced by subsequent candidates within bounded attempts. A successful test reflects conditions at the time of testing and does not guarantee continuing connectivity.
+
+Step 8 — Successful connection. The interface displays the connection status and relevant configuration. A six-hour session timer is intended to begin upon successful connection. The Software opens https://netronixgiki.com/ in the default browser once per successful connection. Browser launch is separate from network validation.
+
+Step 9 — Active session. Minimizing the application is intended to keep it running in the system tray without ending the connection or stopping the session timer. Diagnostic and speed-test operations, where available, are intended not to modify the active adapter configuration.
+
+Step 10 — Disconnection. On manual disconnection or session expiration, the intended release behaviour is to cancel configuration-changing operations, return the affected adapter to automatic IPv4 and DNS assignment, remove temporary settings introduced by the Software where necessary, and verify the resulting configuration. A new DHCP lease or internet connection need not be available for automatic assignment to have been restored.
+
+21. SHUTDOWN, FAILURE HANDLING AND RECOVERY SAFEGUARDS
+
+Normal closure: Pressing the window cross button, Alt+F4 or selecting Exit from the system tray is intended to initiate complete shutdown rather than merely hide the window. If the Software has modified the adapter, the shutdown routine is designed to reset the relevant configuration before terminating. Closing an unused application should not alter network settings.
+
+Cancellation and failed attempts: The intended design uses bounded operations, cancellation and coordinated configuration changes so that a cancelled connection attempt cannot continue writing settings after cleanup begins. If a connection fails after modification, the Software should attempt to return the affected adapter to automatic configuration. Failure to complete cleanup should be reported rather than concealed.
+
+Concurrent operations: A single-instance design and serialized adapter modifications are intended to reduce conflicts between connection, disconnection, timeout and shutdown requests. Independent discovery operations may be performed concurrently, but competing adapter writes should not occur. Diagnostics and speed testing should not unnecessarily delay cleanup.
+
+Unexpected crashes and forced termination: Windows may retain static network settings if the application is forcibly terminated, crashes before cleanup, or cannot execute its shutdown routine. A recovery design may retain minimal local records identifying the modified adapter and pending cleanup. On a subsequent launch, such records should be validated against the actual adapter and its current settings before any recovery operation. Stale records must not be treated as authority to overwrite later intentional user changes. Recovery on the next launch is not the same as immediate recovery at the moment of a crash.
+
+Power loss and operating-system shutdown: Abrupt power loss, a system crash or forced shutdown can prevent application code from running. No ordinary application can guarantee execution of cleanup code in those circumstances. A normal Windows shutdown may allow cleanup, but the operating system can impose time limits. After restart, automatic recovery depends on the implemented recovery mechanism, the availability of the adapter and Windows permissions.
+
+Sleep, hibernation and cable removal: Network conditions may change while a device sleeps, hibernates or is disconnected. A previously working configuration may no longer be valid. The intended design accounts for session expiration and revalidation where appropriate, but cannot guarantee uninterrupted connectivity or immediate cleanup when Windows is unavailable.
+
+Manual recovery: If automatic recovery fails, open Windows Network Connections (for example, run ncpa.cpl), identify the affected Ethernet adapter, open its Properties, select Internet Protocol Version 4 (TCP/IPv4), and open Properties. Select Obtain an IP address automatically and Obtain DNS server address automatically if automatic configuration is appropriate for your device. Apply the changes. If your device originally required intentional static settings, restore the settings you recorded instead or seek assistance from the device administrator. Do not change unrelated adapters. Contact university IT if the problem persists. Resetting to DHCP may again expose the device to the original rogue DHCP problem; it does not repair the underlying network.
+
+22. TESTING AND QUALITY ASSURANCE
+
+According to the release team’s reported testing, TEMPiX has been tested on more than 22 devices as on 09/12/2026 8:26 pm across all hostels and across almost all VLAN configurations. This testing provides practical evidence of compatibility within the environments examined. It is not exhaustive certification, an independent audit or proof that every Windows version, driver, hardware combination, network state or failure scenario has been tested successfully.
+
+The intended engineering safeguards include restricted address selection, adapter-specific operations, candidate validation, conflict checks, bounded retries, cancellation, coordinated cleanup, session expiration, local recovery information where implemented, and explicit user warnings. These measures are intended to reduce the likelihood and duration of inconvenience for typical users. They cannot eliminate all possible failures. The actual release implementation and its recovery behaviour must be verified against the distributed executable before these descriptions are relied upon as confirmed capabilities.
+
+23. FINAL ACKNOWLEDGEMENT
+
+By choosing to use TEMPiX, you acknowledge that use is voluntary; that the Software modifies Windows Ethernet settings; that existing manual IPv4 and DNS settings may be replaced; that normal disconnection is intended to return the affected adapter to automatic configuration; that crashes and other exceptional events may require manual recovery; and that you accept the risks and limitations described above to the extent permitted by applicable law. You agree that the Released Parties are entitled to the liability limitations and other protections set out in this agreement to the maximum extent legally enforceable.
+
+If you do not accept these terms, do not proceed with use of the Software.
+
+24. PROJECT GOVERNANCE, RETAINED RIGHTS AND HANDOVER
+
+NETRONiX, acting through its duly authorised incumbent ResNet Administrator, retains exclusive governance and control of the official TEMPiX project, including its official releases, branding and distribution channels, and reserves all intellectual property rights it lawfully holds in the project. To the extent permitted by applicable law, no change in external circumstances, personnel, institutional oversight or operational arrangements shall of itself transfer or diminish those rights.
+
+Any handover of official project control or assignment of project rights to another society, department, administration or other party is effective only to the extent expressly stated in a written agreement signed by the incumbent ResNet Administrator acting with authority on behalf of NETRONiX and by any other rights holder whose consent or signature is required by law.
+
+Any attempt to assume or represent control of the official TEMPiX project without the required written authorisation is prohibited. NETRONiX will take appropriate legal action in response to an unauthorised takeover or attempt where grounds for action exist under applicable law. This section preserves rights already granted under applicable open-source and third-party licences and rights that cannot lawfully be restricted.
+
+END OF AGREEMENT

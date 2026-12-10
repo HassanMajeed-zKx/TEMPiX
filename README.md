@@ -1,2 +1,9 @@
 # TEMPiX
-Basically resolves rouge DHCP disruptions temporarily inside GIKI Campus ONLY. 
+
+TEMPiX is a Windows utility for authorised GIKI hostel Ethernet users. It applies a temporary IPv4 configuration when automatic address assignment fails.
+
+Download **TEMPiX.exe** from [GitHub Releases](https://github.com/HassanMajeed-zKx/TEMPiX/releases/latest). Run it on Windows x64 and approve the administrator prompt. TEMPiX uses the Windows .NET Framework 4.8 runtime.
+
+Read the [Terms of Service](TERMS-OF-SERVICE.txt) before connecting. Third-party licenses and notices are also available in the application's Terms of Service tab.
+
+For campus network support, visit [NETRONiX](https://netronixgiki.com/).
