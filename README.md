@@ -1,6 +1,6 @@
 # TEMPiX
 
-TEMPiX is a Windows utility for authorised GIKI hostel Ethernet users. It applies a temporary IPv4 configuration when automatic address assignment fails.
+TEMPiX is a Windows utility for GIKI hostel Ethernet users. It applies a temporary IPv4 configuration when automatic address assignment fails and resolves the most common internet connectivity issues. 
 
 Download **TEMPiX.exe** from [GitHub Releases](https://github.com/HassanMajeed-zKx/TEMPiX/releases/latest). Run it on Windows x64 and approve the administrator prompt. TEMPiX uses the Windows .NET Framework 4.8 runtime.
 
