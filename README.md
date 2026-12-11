@@ -9,3 +9,5 @@ After installing version 1.0.1 or later, click **Check for Updates** in TEMPiX t
 Read the [Terms of Service](TERMS-OF-SERVICE.txt) before connecting. Third-party licenses and notices are also available in the application's Terms of Service tab.
 
 For campus network support, visit [NETRONiX](https://netronixgiki.com/).
+
+TEMPiX is and always will be free and open source forever. 
