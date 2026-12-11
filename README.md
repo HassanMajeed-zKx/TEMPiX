@@ -10,4 +10,6 @@ Read the [Terms of Service](TERMS-OF-SERVICE.txt) before connecting. Third-party
 
 For campus network support, visit [NETRONiX](https://netronixgiki.com/).
 
-TEMPiX is and always will be free and open source forever. 
+TEMPiX is and always will be free and open source forever.
+
+The [TEMPiX Source Edition](https://github.com/HassanMajeed-zKx/TEMPiX-source) contains the public MIT-licensed source, build instructions, and a sample configuration.
